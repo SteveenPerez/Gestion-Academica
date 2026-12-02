@@ -1,0 +1,84 @@
+{
+  "programas": [
+    {
+      "id": "1",
+      "nombre": "Análisis y Desarrollo de Software",
+      "duracion": "24 meses",
+      "nivel": "Tecnólogo"
+    },
+    {
+      "id": "2",
+      "nombre": "Programación de Software",
+      "duracion": "12 meses",
+      "nivel": "Técnico"
+    }
+  ],
+  "aprendices": [
+    {
+      "id": "1",
+      "documento": "1001234567",
+      "nombre": "Laura Gómez",
+      "ciudad": "Bogotá",
+      "estado": "Activo"
+    },
+    {
+      "id": "2",
+      "documento": "1009876543",
+      "nombre": "Carlos Pérez",
+      "ciudad": "Medellín",
+      "estado": "Inactivo"
+    }
+  ],
+  "instructores": [
+    {
+      "id": "1",
+      "nombre": "Andrés Martínez",
+      "especialidad": "Desarrollo Web"
+    },
+    {
+      "id": "2",
+      "nombre": "Sofía Ramírez",
+      "especialidad": "Bases de Datos"
+    }
+  ],
+  "cursos": [
+    {
+      "id": "1",
+      "nombre": "Frontend con JavaScript",
+      "programaId": "1",
+      "duracion": "8 semanas",
+      "intensidadHoraria": "80 horas"
+    },
+    {
+      "id": "2",
+      "nombre": "Bases de Datos Relacionales",
+      "programaId": "2",
+      "duracion": "6 semanas",
+      "intensidadHoraria": "60 horas"
+    }
+  ],
+  "matriculas": [
+    {
+      "id": "1",
+      "aprendizId": "1",
+      "cursoId": "1",
+      "fecha": "2026-12-01"
+    }
+  ],
+  "calificaciones": [
+    {
+      "id": "1",
+      "aprendizNombre": "Laura Gómez",
+      "cursoNombre": "Frontend con JavaScript",
+      "nota": 4.5,
+      "observacion": "Excelente desempeño en peticiones fetch"
+    },
+    {
+      "id": "2",
+      "aprendizNombre": "Carlos Pérez",
+      "cursoNombre": "Bases de Datos Relacionales",
+      "nota": 2.4,
+      "observacion": "Debe reforzar consultas SQL"
+    }
+  ]
+}

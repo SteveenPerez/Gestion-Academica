@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestión Académica</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Sistema de Gestión Académica</h1>
+    <div id="alerta" class="alerta oculto"></div>
+  </header>
+
+  <main>
+    <!-- 1. Gestión de Aprendices -->
+    <section class="card">
+      <h2>Gestión de Aprendices</h2>
+      <form id="form-aprendiz" class="formulario">
+        <input type="text" id="documento" placeholder="Documento" required />
+        <input type="text" id="nombre" placeholder="Nombre completo" required />
+        <input type="text" id="ciudad" placeholder="Ciudad" required />
+        <select id="estado">
+          <option value="Activo">Activo</option>
+          <option value="Inactivo">Inactivo</option>
+        </select>
+        <button type="submit">Registrar Aprendiz</button>
+      </form>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Documento</th>
+            <th>Nombre</th>
+            <th>Ciudad</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-aprendices"></tbody>
+      </table>
+    </section>
+
+    <!-- 2. Oferta Académica -->
+    <section class="card">
+      <h2>Oferta Académica (Cursos y Programas)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Curso</th>
+            <th>Duración</th>
+            <th>Intensidad Horaria</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-cursos"></tbody>
+      </table>
+    </section>
+
+    <!-- 3. Proceso de Matrícula -->
+    <section class="card">
+      <h2>Proceso de Matrícula</h2>
+      <form id="form-matricula" class="formulario">
+        <select id="matricula-aprendiz" required>
+          <option value="">Seleccione un aprendiz...</option>
+        </select>
+        <select id="matricula-curso" required>
+          <option value="">Seleccione un curso...</option>
+        </select>
+        <button type="submit">Matricular</button>
+      </form>
+    </section>
+
+    <!-- 4. Historial de Notas -->
+    <section class="card">
+      <h2>Historial de Notas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Aprendiz</th>
+            <th>Curso</th>
+            <th>Nota</th>
+            <th>Observación</th>
+          </tr>
+        </thead>
+        <tbody id="tabla-notas"></tbody>
+      </table>
+    </section>
+
+    <!-- 5. Prueba controlada de error 404 -->
+    <section class="card">
+      <h2>Prueba de Manejo de Errores HTTP</h2>
+      <button id="btn-error-404" type="button" class="btn-peligro">
+        Consultar recurso inexistente (404)
+      </button>
+    </section>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

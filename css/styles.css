@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+header {
+  max-width: 1000px;
+  margin: 0 auto 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  margin: 0 auto 20px;
+  max-width: 1000px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.formulario {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.formulario input,
+.formulario select,
+button {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  background-color: #0056b3;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.btn-peligro {
+  background-color: #c82333;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background-color: #f0f2f5;
+}
+
+.nota-baja {
+  background-color: #fde8e8;
+  color: #b91c1c;
+  font-weight: bold;
+}
+
+.alerta {
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.alerta.exito {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.alerta.error {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.oculto {
+  display: none;
+}
