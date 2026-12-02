@@ -19,13 +19,22 @@
     </div>
   </header>
 
+  <!-- Barra de navegación por pestañas -->
+  <nav class="navbar" id="navbar-tabs">
+    <button type="button" class="tab-btn activa" data-tab="tab-aprendices">Gestión de Aprendices</button>
+    <button type="button" class="tab-btn" data-tab="tab-cursos">Oferta Académica</button>
+    <button type="button" class="tab-btn" data-tab="tab-matricula">Proceso de Matrícula</button>
+    <button type="button" class="tab-btn" data-tab="tab-notas">Historial de Notas</button>
+    <button type="button" class="tab-btn" data-tab="tab-errores">Manejo de Errores HTTP</button>
+  </nav>
+
   <div class="contenedor-alerta">
     <div id="alerta" class="alerta oculto"></div>
   </div>
 
   <main>
     <!-- 1. Gestión de Aprendices -->
-    <section class="card">
+    <section id="tab-aprendices" class="card tab-panel">
       <div class="card-header">
         <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Aprendices" class="icono" />
         <h2>Gestión de Aprendices</h2>
@@ -56,7 +65,7 @@
     </section>
 
     <!-- 2. Oferta Académica -->
-    <section class="card">
+    <section id="tab-cursos" class="card tab-panel oculto">
       <div class="card-header">
         <img src="https://cdn-icons-png.flaticon.com/512/2436/2436874.png" alt="Cursos" class="icono" />
         <h2>Oferta Académica (Cursos y Programas)</h2>
@@ -74,7 +83,7 @@
     </section>
 
     <!-- 3. Proceso de Matrícula -->
-    <section class="card">
+    <section id="tab-matricula" class="card tab-panel oculto">
       <div class="card-header">
         <img src="https://cdn-icons-png.flaticon.com/512/2921/2921222.png" alt="Matrícula" class="icono" />
         <h2>Proceso de Matrícula</h2>
@@ -91,7 +100,7 @@
     </section>
 
     <!-- 4. Historial de Notas -->
-    <section class="card">
+    <section id="tab-notas" class="card tab-panel oculto">
       <div class="card-header">
         <img src="https://cdn-icons-png.flaticon.com/512/2995/2995455.png" alt="Notas" class="icono" />
         <h2>Historial de Notas</h2>
@@ -110,7 +119,7 @@
     </section>
 
     <!-- 5. Prueba controlada de error 404 -->
-    <section class="card">
+    <section id="tab-errores" class="card tab-panel oculto">
       <div class="card-header">
         <img src="https://cdn-icons-png.flaticon.com/512/595/595067.png" alt="Error" class="icono" />
         <h2>Prueba de Manejo de Errores HTTP</h2>
