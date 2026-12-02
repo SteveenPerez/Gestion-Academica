@@ -111,18 +111,31 @@ tablaAprendices.addEventListener("click", async (e) => {
   }
 });
 
-// 4. Cargar Oferta Académica (GET)
+// 4. Cargar Oferta Académica (GET) cruzando cursos con programas
 async function cargarCursos() {
-  const res = await obtenerRegistros("cursos");
-  if (!res.ok) return;
+  const [resCursos, resProgramas] = await Promise.all([
+    obtenerRegistros("cursos"),
+    obtenerRegistros("programas"),
+  ]);
+  if (!resCursos.ok) return;
+
+  const programasMap = new Map(
+    (resProgramas.ok ? resProgramas.data : []).map((p) => [String(p.id), p])
+  );
 
   tablaCursos.innerHTML = "";
   selectCurso.innerHTML = '<option value="">Seleccione un curso...</option>';
 
-  res.data.forEach((curso) => {
+  resCursos.data.forEach((curso) => {
+    const programa = programasMap.get(String(curso.programaId));
+    const nombrePrograma = programa
+      ? `${programa.nombre} (${programa.nivel})`
+      : "Sin programa";
+
     const tr = document.createElement("tr");
     tr.innerHTML = `
       <td>${curso.nombre}</td>
+      <td>${nombrePrograma}</td>
       <td>${curso.duracion}</td>
       <td>${curso.intensidadHoraria}</td>
     `;
