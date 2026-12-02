@@ -181,3 +181,39 @@ tr:hover td {
 .oculto {
   display: none;
 }
+
+/* Navegación por pestañas */
+.navbar {
+  max-width: 1000px;
+  margin: 0 auto 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  background-color: #1c212b;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #2d3442;
+}
+
+.tab-btn {
+  flex: 1 1 auto;
+  background-color: transparent;
+  color: #9ca3af;
+  border: 1px solid transparent;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.tab-btn:hover {
+  background-color: #232936;
+  color: #e5e7eb;
+  transform: none;
+}
+
+.tab-btn.activa {
+  background-color: #10b981;
+  color: #111827;
+  border-color: #10b981;
+}
