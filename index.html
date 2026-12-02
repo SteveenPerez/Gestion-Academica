@@ -7,15 +7,29 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <header>
-    <h1>Sistema de Gestión Académica</h1>
-    <div id="alerta" class="alerta oculto"></div>
+  <header class="hero">
+    <img
+      src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80"
+      alt="Estudiantes colaborando"
+      class="hero-img"
+    />
+    <div class="hero-overlay">
+      <h1>Sistema de Gestión Académica</h1>
+      <p>Plataforma de administración de aprendices, cursos, matrículas y calificaciones</p>
+    </div>
   </header>
+
+  <div class="contenedor-alerta">
+    <div id="alerta" class="alerta oculto"></div>
+  </div>
 
   <main>
     <!-- 1. Gestión de Aprendices -->
     <section class="card">
-      <h2>Gestión de Aprendices</h2>
+      <div class="card-header">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Aprendices" class="icono" />
+        <h2>Gestión de Aprendices</h2>
+      </div>
       <form id="form-aprendiz" class="formulario">
         <input type="text" id="documento" placeholder="Documento" required />
         <input type="text" id="nombre" placeholder="Nombre completo" required />
@@ -43,7 +57,10 @@
 
     <!-- 2. Oferta Académica -->
     <section class="card">
-      <h2>Oferta Académica (Cursos y Programas)</h2>
+      <div class="card-header">
+        <img src="https://cdn-icons-png.flaticon.com/512/2436/2436874.png" alt="Cursos" class="icono" />
+        <h2>Oferta Académica (Cursos y Programas)</h2>
+      </div>
       <table>
         <thead>
           <tr>
@@ -58,7 +75,10 @@
 
     <!-- 3. Proceso de Matrícula -->
     <section class="card">
-      <h2>Proceso de Matrícula</h2>
+      <div class="card-header">
+        <img src="https://cdn-icons-png.flaticon.com/512/2921/2921222.png" alt="Matrícula" class="icono" />
+        <h2>Proceso de Matrícula</h2>
+      </div>
       <form id="form-matricula" class="formulario">
         <select id="matricula-aprendiz" required>
           <option value="">Seleccione un aprendiz...</option>
@@ -72,7 +92,10 @@
 
     <!-- 4. Historial de Notas -->
     <section class="card">
-      <h2>Historial de Notas</h2>
+      <div class="card-header">
+        <img src="https://cdn-icons-png.flaticon.com/512/2995/2995455.png" alt="Notas" class="icono" />
+        <h2>Historial de Notas</h2>
+      </div>
       <table>
         <thead>
           <tr>
@@ -88,7 +111,10 @@
 
     <!-- 5. Prueba controlada de error 404 -->
     <section class="card">
-      <h2>Prueba de Manejo de Errores HTTP</h2>
+      <div class="card-header">
+        <img src="https://cdn-icons-png.flaticon.com/512/595/595067.png" alt="Error" class="icono" />
+        <h2>Prueba de Manejo de Errores HTTP</h2>
+      </div>
       <button id="btn-error-404" type="button" class="btn-peligro">
         Consultar recurso inexistente (404)
       </button>
