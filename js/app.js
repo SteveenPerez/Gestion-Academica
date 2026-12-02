@@ -187,3 +187,22 @@ document.addEventListener("DOMContentLoaded", () => {
   cargarNotas();
   mostrarAlerta("200 OK: Datos cargados desde json-server.");
 });
+
+// Navegación por pestañas
+const navbarTabs = document.getElementById("navbar-tabs");
+const tabButtons = document.querySelectorAll(".tab-btn");
+const tabPanels = document.querySelectorAll(".tab-panel");
+
+navbarTabs.addEventListener("click", (e) => {
+  const btn = e.target.closest(".tab-btn");
+  if (!btn) return;
+
+  const targetId = btn.dataset.tab;
+
+  tabButtons.forEach((b) => b.classList.remove("activa"));
+  btn.classList.add("activa");
+
+  tabPanels.forEach((panel) => {
+    panel.classList.toggle("oculto", panel.id !== targetId);
+  });
+});
